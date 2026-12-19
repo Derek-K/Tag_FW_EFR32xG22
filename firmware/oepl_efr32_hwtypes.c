@@ -570,7 +570,8 @@ bool oepl_efr32xg22_get_displayparams(oepl_efr32xg22_displayparams_t* displaypar
     // Apply overrides based on tagtype
     switch(solum_tagtype) {
       case STYPE_SIZE_016:
-        //displayparams->mirrorY = true;
+        displayparams->mirrorY = true;
+        displayparams->mirrorX = true;
         break;
       case STYPE_SIZE_022:
         displayparams->swapXY = true;
